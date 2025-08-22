@@ -1,0 +1,22 @@
+{
+  "name": "zama-confidential-dca-batcher",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.ts",
+    "bot": "ts-node ./bot/bot.ts",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0",
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.12.12",
+    "dotenv": "^16.3.1"
+  },
+  "dependencies": {
+    "ethers": "^6.10.0"
+  }
+}
